@@ -1,1 +1,1 @@
-Este es el archivo CONFLICTO
+Este es el archivo CONFLICTO CAMBIO EN LINEA1 desde Rama_2 por JuanAntonioDiaz
